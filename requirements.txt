@@ -1,2 +1,2 @@
-bottle==0.13.4
+bottle==0.13.5
 paho-mqtt==2.1.0
